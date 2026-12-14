@@ -2,7 +2,7 @@
 <!DOCTYPE PLUGIN [
 <!ENTITY name      "gpustat">
 <!ENTITY author    "SimonFair">
-<!ENTITY version   "2026.11.28">
+<!ENTITY version   "2026.12.14">
 <!ENTITY launch    "Settings/GPUStatSettings">
 <!ENTITY gitURL    "https://raw.githubusercontent.com/SimonFair/&name;-unraid/master">
 <!ENTITY pluginURL "&gitURL;/&name;.plg">
@@ -10,7 +10,7 @@
 <!ENTITY plgPATH   "/boot/config/plugins/&name;">
 <!ENTITY plgNAME   "&name;-&version;-x86_64">
 <!ENTITY emhttp    "/usr/local/emhttp/plugins/&name;">
-<!ENTITY sha256 "31d40dbd7ba8097376054ef261bd8024f7b689c9a7c3cf6f5ab5ca21ee549445">
+<!ENTITY sha256 "782030b095ac96fe8b02e8f4eb10843b0fbad2f0533f4bfa04a59f20d0f7adaf">
 ]>
 
 <PLUGIN
@@ -50,6 +50,10 @@
 -->
 
 <CHANGES>
+###2026.12.14
+
+- Fix GPU dashboard requests for names containing reserved URL characters, such as &amp;, +, and #. Thanks to nukewarrior.
+
 ###2026.11.28
 
 - Fix for name matching with space thanks to rutj87
