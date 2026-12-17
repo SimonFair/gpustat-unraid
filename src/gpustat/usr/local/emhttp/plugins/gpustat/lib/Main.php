@@ -793,7 +793,7 @@ class Main
         $controlGroup = $this->getControlGroup((int) $process['pid']);
         $usedMemory = (int) $this->stripText(' MiB', $process['memory'] ?? '');
 
-        if ($controlGroup && preg_match('/docker\/([a-z0-9]+)$/', $controlGroup, $matches)) {
+        if ($controlGroup && preg_match('/docker\/([a-z0-9]+)/', $controlGroup, $matches)) {
             $dockerInfo = $this->getDockerContainerInspect($matches[1]);
         }
 
